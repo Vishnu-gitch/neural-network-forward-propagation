@@ -1,0 +1,13 @@
+
+---
+
+## ⚙️ Requirements
+
+- Python 3.x
+- NumPy
+- Jupyter Notebook or Google Colab
+
+Install dependencies using:
+
+```bash
+pip install -r requirements.txt
